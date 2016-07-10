@@ -6,3 +6,6 @@ This repo is inspired by [Rafase](https://github.com/Rafase282/)
 **Sincere Request**
 
 First try to follow the **Read - Search - Ask** Methods and if you are unable to solve then follow my approach to problem and still unable to find solution you can see my code.
+
+## Basic Algorithm Scripting
+1. [Reverse a String](#)
