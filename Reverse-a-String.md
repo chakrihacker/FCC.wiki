@@ -18,9 +18,9 @@ let's say
 var str = "chakri";
 //Now try to change a character in string
 str[2] = "z";
-It won't happen if you print str to console
+//It won't happen if you print str to console
 console.log(str); // prints chakri
-You can do one thing
+//You can do one thing
 str+= "z";
 console.log(str) // prints chakriz
 ```
